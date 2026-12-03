@@ -1,0 +1,2602 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Majstor u Kući Niš | Vodomaterijal, Elektromaterijal, Bojleri, Alati i Servis</title>
+  <meta name="description" content="Majstor u Kući Niš — prodaja vodomaterijala, elektromaterijala, bojlera, rasvete, alata i malih kućnih aparata. Ovlašćeni servis za Metalac, Termorad i Elit bojlere. Telefon: 0638 458 443." />
+  <meta name="keywords" content="Majstor u kući Niš, vodomaterijal Niš, elektromaterijal Niš, bojleri Niš, servis bojlera Metalac Termorad Elit, alati Niš, rasveta Niš" />
+  <meta name="author" content="Majstor u Kući Niš" />
+  <style>
+    /* =========================================================================
+       DIZAJN TOKENI I PROMENLJIVE TEME (ČIST PRODUKCIONI CSS BEZ CDN-A)
+       ========================================================================= */
+    :root {
+      --primary: #0F2544;
+      --primary-dark: #09182E;
+      --accent: #EA4C1E;
+      --accent-dark: #C83B12;
+      --bg: #F4F6F9;
+      --card-bg: #FFFFFF;
+      --text-main: #0F2544;
+      --text-muted: #526077;
+      --border: #DCE2EC;
+      --success: #059669;
+      --danger: #DC2626;
+      --warning: #D97706;
+      --radius: 14px;
+      --btn-radius: 10px;
+      --img-height: 190px;
+      --shadow-sm: 0 2px 8px rgba(15, 37, 68, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 37, 68, 0.10);
+      --shadow-lg: 0 18px 40px rgba(9, 24, 46, 0.22);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; font-size: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Dugmad */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--btn-radius);
+      font-weight: 700;
+      font-size: 0.875rem;
+      transition: transform 0.12s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+      min-height: 40px;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 3px 10px rgba(234, 76, 30, 0.25); }
+    .btn-accent:hover { background: var(--accent-dark); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--primary); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #F8FAFC; border-color: var(--primary); }
+    .btn-ghost-light { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.22); }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.22); }
+    .btn-danger { background: #FEE2E2; color: var(--danger); }
+    .btn-danger:hover { background: #FECACA; }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-sm { padding: 6px 12px; font-size: 0.8rem; min-height: 34px; }
+
+    /* Forme */
+    .input, .select, .textarea {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: var(--btn-radius);
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-main);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .input:focus, .select:focus, .textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(234, 76, 30, 0.14);
+    }
+    .label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    /* Gornja traka */
+    .topbar {
+      background: var(--primary-dark);
+      color: #E2E8F0;
+      font-size: 0.78rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 0;
+    }
+    .topbar-left, .topbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .dot-live {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+      margin-right: 6px;
+    }
+    .badge-pill {
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.1);
+      color: #FCD34D;
+      font-weight: 700;
+    }
+
+    /* Glavno zaglavlje */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--primary);
+      color: #fff;
+      border-bottom: 4px solid var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+    .header-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      color: #fff;
+    }
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--btn-radius);
+      background: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand-city {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      font-size: 0.75rem;
+      color: #CBD5E1;
+    }
+
+    .header-search {
+      flex: 1 1 320px;
+      max-width: 520px;
+      position: relative;
+    }
+    .header-search input {
+      width: 100%;
+      padding: 10px 40px 10px 14px;
+      border-radius: var(--btn-radius);
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .header-search input::placeholder { color: #CBD5E1; }
+    .header-search input:focus {
+      background: #fff;
+      color: var(--primary);
+    }
+    .header-search input:focus::placeholder { color: #64748B; }
+    .header-search-icon {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .cart-btn {
+      background: #fff;
+      color: var(--primary);
+      font-weight: 800;
+      padding: 9px 14px;
+      border-radius: var(--btn-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .cart-btn:hover { background: #FFF7ED; }
+    .cart-count {
+      background: var(--accent);
+      color: #fff;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .admin-trigger-btn {
+      color: #CBD5E1;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: var(--btn-radius);
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .admin-trigger-btn:hover { background: rgba(255,255,255,0.15); color: #fff; }
+    .admin-trigger-btn.logged-in {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    /* Traka kategorija */
+    .cat-bar {
+      background: var(--primary-dark);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .cat-scroll {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0;
+      scrollbar-width: thin;
+    }
+    .cat-tab {
+      white-space: nowrap;
+      padding: 7px 13px;
+      border-radius: var(--btn-radius);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #E2E8F0;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .cat-tab:hover { background: rgba(255,255,255,0.12); color: #fff; }
+    .cat-tab.active { background: var(--accent); color: #fff; }
+
+    /* Glavni prostor */
+    main { flex: 1; padding: 24px 0 48px; }
+
+    /* Hero baner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      color: #FED7AA;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(1.45rem, 2.8vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: #E2E8F0;
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+      max-width: 620px;
+    }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-card {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: var(--radius);
+      padding: 18px;
+      font-size: 0.85rem;
+    }
+    .hero-card-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #FDBA74;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .hero-card-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .hero-locations {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      font-size: 0.8rem;
+      color: #F1F5F9;
+      display: grid;
+      gap: 4px;
+    }
+
+    /* Raspored prodavnice (top menu vs sidebar) */
+    .shop-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    .shop-layout.with-sidebar {
+      grid-template-columns: 260px 1fr;
+      align-items: start;
+    }
+    .sidebar-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 90px;
+    }
+    .sidebar-item {
+      width: 100%;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: var(--btn-radius);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .sidebar-item:hover { background: #F1F5F9; }
+    .sidebar-item.active { background: var(--accent); color: #fff; }
+
+    /* Filter traka */
+    .filter-panel {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 10px;
+    }
+    .sub-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .chip {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #F1F5F9;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+    .chip:hover { border-color: var(--accent); }
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .filter-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Mreža i kartice artikala */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .products-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .products-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .products-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .products-grid.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .products-grid.layout-list { grid-template-columns: 1fr; }
+
+    .product-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .products-grid.layout-list .product-card {
+      flex-direction: row;
+    }
+    .product-media {
+      position: relative;
+      height: var(--img-height);
+      background: #F8FAFC;
+      overflow: hidden;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .products-grid.layout-list .product-media {
+      width: 220px;
+      height: auto;
+      min-height: 170px;
+    }
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .product-card:hover .product-media img { transform: scale(1.04); }
+
+    .badge-sku {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .badge-stock {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .badge-stock.in { background: #DCFCE7; color: #166534; }
+    .badge-stock.out { background: #FEE2E2; color: #991B1B; }
+
+    .product-body {
+      padding: 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .product-cat {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .product-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.35;
+      cursor: pointer;
+      margin-bottom: 6px;
+    }
+    .product-title:hover { color: var(--accent); }
+    .product-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .product-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .price-label { font-size: 0.68rem; color: var(--text-muted); }
+    .price-value { font-size: 1.08rem; font-weight: 800; color: var(--text-main); }
+
+    /* Admin panel */
+    .card-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+    .admin-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .admin-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .admin-grid-2 {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 0.86rem; }
+    th {
+      text-align: left;
+      padding: 11px 10px;
+      background: #F8FAFC;
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 11px 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+
+    /* Hosting export highlight box */
+    .hosting-box {
+      background: linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 100%);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    /* Modali i fioka korpe */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 24, 46, 0.62);
+      z-index: 70;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal {
+      background: #fff;
+      border-radius: var(--radius);
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 24, 46, 0.58);
+      z-index: 80;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .drawer {
+      background: #fff;
+      width: 100%;
+      max-width: 460px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+    }
+    .drawer-head {
+      padding: 18px 20px;
+      background: var(--primary);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px;
+    }
+    .drawer-foot {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border);
+      background: #F8FAFC;
+    }
+
+    /* Toast */
+    .toast-wrap {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 360px;
+    }
+    .toast {
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: var(--btn-radius);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      border-left: 4px solid var(--accent);
+    }
+    .toast.error { border-left-color: var(--danger); background: #7F1D1D; }
+
+    /* Futer */
+    .footer {
+      background: var(--primary);
+      color: #CBD5E1;
+      border-top: 4px solid var(--accent);
+      padding: 36px 0 24px;
+      font-size: 0.84rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+    .footer h4 { color: #fff; font-size: 0.95rem; margin-bottom: 10px; }
+    .footer-bottom {
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: #94A3B8;
+    }
+
+    /* Responzivnost */
+    @media (max-width: 1024px) {
+      .hero { grid-template-columns: 1fr; }
+      .shop-layout.with-sidebar { grid-template-columns: 1fr; }
+      .sidebar-box { position: static; }
+      .admin-grid-2 { grid-template-columns: 1fr; }
+      .products-grid, .products-grid.cols-4, .products-grid.cols-5 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .filter-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .products-grid, .products-grid.cols-2, .products-grid.cols-3, .products-grid.cols-4, .products-grid.cols-5 {
+        grid-template-columns: 1fr;
+      }
+      .products-grid.layout-list .product-card { flex-direction: column; }
+      .products-grid.layout-list .product-media { width: 100%; height: var(--img-height); }
+      .filter-grid, .form-row-2, .form-row-3, .footer-grid { grid-template-columns: 1fr; }
+      .hero { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast obaveštenja -->
+  <div id="toast-wrap" class="toast-wrap"></div>
+
+  <!-- Gornja info traka -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><span class="dot-live"></span><strong id="ui-top-banner">Besplatna dostava preko 10.000 RSD | Ovlašćeni servis Metalac, Termorad, Elit</strong></span>
+        <a href="tel:0638458443">📞 0638 458 443</a>
+        <a href="mailto:majstorukucinis@gmail.com">✉️ majstorukucinis@gmail.com</a>
+      </div>
+      <div class="topbar-right">
+        <span>🕒 Pon–Pet 08–20h | Sub 08–15h</span>
+        <span class="badge-pill">Niš — 3 lokacije</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glavno zaglavlje -->
+  <header class="header">
+    <div class="container header-main">
+      <button type="button" class="brand" onclick="switchToStore()">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M10 20v-6h4v6"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">
+            <span id="ui-brand-title">MAJSTOR U KUĆI</span>
+            <span id="ui-brand-city" class="brand-city">NIŠ</span>
+          </div>
+          <div id="ui-brand-sub" class="brand-sub">Vodomaterijal, elektromaterijal, bojleri, alati i servis</div>
+        </div>
+      </button>
+
+      <div class="header-search">
+        <input
+          id="global-search"
+          type="text"
+          placeholder="Pretraži artikle po nazivu, SKU šifri, kategoriji..."
+          oninput="onGlobalSearchInput(this.value)"
+        />
+        <span class="header-search-icon">🔍</span>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="cart-btn" onclick="openCartDrawer()">
+          <span>🧺 Korpa</span>
+          <span id="cart-count-badge" class="cart-count">0</span>
+        </button>
+
+        <button type="button" id="admin-header-btn" class="admin-trigger-btn" onclick="handleAdminHeaderClick()">
+          <span id="admin-header-btn-text">🔒 Admin prijava</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Horizontalna traka kategorija -->
+    <nav id="top-cat-bar" class="cat-bar" aria-label="Kategorije prodavnice">
+      <div id="top-cat-list" class="container cat-scroll"></div>
+    </nav>
+  </header>
+
+  <!-- GLAVNI SADRŽAJ -->
+  <main class="container">
+
+    <!-- ==================== JAVNI REŽIM PRODAVNICE ==================== -->
+    <section id="storefront-view">
+
+      <!-- Hero baner -->
+      <div id="hero-section" class="hero">
+        <div>
+          <div class="hero-badge">🔧 Ovlašćeni servis: Metalac • Termorad • Elit bojleri</div>
+          <h1 id="ui-hero-title">Sve za instalacije, kupatilo, rasvetu i dom na jednom mestu u Nišu</h1>
+          <p id="ui-hero-desc">
+            Preko 5.000 artikala vodomaterijala, sanitarija, bojlera, elektromaterijala i profesionalnog alata. Poručite online uz brzu dostavu na adresu ili preuzmite istog dana u jednoj od naše 3 radnje u Nišu.
+          </p>
+          <div class="hero-btns">
+            <button type="button" class="btn btn-accent" onclick="scrollToCatalog()">Istraži ponudu ↓</button>
+            <button type="button" class="btn btn-ghost-light" onclick="openServiceModal()">🛠️ Zakaži servis ili montažu</button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-title">Kontakt i radnje — Niš</div>
+          <div class="hero-card-row">
+            <span>Telefon / Servis:</span>
+            <a href="tel:0638458443" style="font-weight:800;color:#fff;">0638 458 443</a>
+          </div>
+          <div class="hero-card-row">
+            <span>E-mail:</span>
+            <a href="mailto:majstorukucinis@gmail.com" style="font-weight:700;color:#FED7AA;">majstorukucinis@gmail.com</a>
+          </div>
+          <div class="hero-locations">
+            <div>📍 <strong>Radnja 1:</strong> Branka Miljkovića 104, Niš</div>
+            <div>📍 <strong>Radnja 2:</strong> 7. jula 35, Niš</div>
+            <div>📍 <strong>Radnja 3:</strong> TC Roda, 1. sprat, Niš</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kontejner prodavnice -->
+      <div id="shop-layout" class="shop-layout">
+        <!-- Bočni meni kategorija (po izboru u UI podešavanjima) -->
+        <aside id="sidebar-cats" class="sidebar-box hidden">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:0.85rem;text-transform:uppercase;">📂 Kategorije</strong>
+            <button type="button" style="font-size:0.75rem;color:var(--accent);font-weight:700;" onclick="resetFilters()">Sve</button>
+          </div>
+          <div id="sidebar-cat-list"></div>
+        </aside>
+
+        <!-- Katalog -->
+        <div id="catalog-anchor">
+          <div class="filter-panel">
+            <div class="filter-grid">
+              <div>
+                <label class="label" for="filter-search">Pretraga kataloga</label>
+                <input
+                  id="filter-search"
+                  class="input"
+                  type="text"
+                  placeholder="Naziv, SKU, brend (VOX, Metalac, LED...)"
+                  oninput="syncSearchAndRender(this.value)"
+                />
+              </div>
+              <div>
+                <label class="label" for="filter-main-cat">Glavna kategorija</label>
+                <select id="filter-main-cat" class="select" onchange="onMainCategorySelectChange()"></select>
+              </div>
+              <div>
+                <label class="label" for="filter-sub-cat">Potkategorija</label>
+                <select id="filter-sub-cat" class="select" onchange="renderCatalog()"></select>
+              </div>
+              <div>
+                <label class="label" for="filter-sort">Sortiranje</label>
+                <select id="filter-sort" class="select" onchange="renderCatalog()">
+                  <option value="featured">Podrazumevani redosled</option>
+                  <option value="price-asc">Cena: od najniže</option>
+                  <option value="price-desc">Cena: od najviše</option>
+                  <option value="name-asc">Naziv: A – Š</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="sub-chips-wrap" class="sub-chips"></div>
+
+            <div class="filter-meta">
+              <span id="catalog-counter">Prikazano 0 artikala</span>
+              <button type="button" style="color:var(--accent);font-weight:700;" onclick="resetFilters()">↺ Poništi sve filtere</button>
+            </div>
+          </div>
+
+          <div id="products-container" class="products-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ADMINISTRATORSKI PANEL ==================== -->
+    <section id="admin-view" class="hidden">
+
+      <!-- Traka za objavu na hosting -->
+      <div class="hosting-box">
+        <div style="max-width:680px;">
+          <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:var(--accent);margin-bottom:3px;">
+            🚀 Objava izmena na web hosting (cPanel / FTP / mCloud)
+          </div>
+          <div style="font-weight:800;font-size:1.05rem;margin-bottom:4px;">
+            Preuzmite gotov <code>index.html</code> sa svim vašim artiklima, slikama i podešavanjima
+          </div>
+          <p style="font-size:0.83rem;color:#475569;">
+            Kada dodate artikle i podesite izgled, kliknite dugme desno da preuzmete samostalan <strong>index.html</strong>. Taj fajl samo prebacite u <code>public_html</code> na vašem hostingu — svi kupci će odmah videti kompletan katalog bez baze podataka!
+          </p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-accent" onclick="exportProductionHtml()">
+            📦 Preuzmi gotov index.html za hosting
+          </button>
+          <button type="button" class="btn btn-outline" onclick="switchToStore()">
+            👁️ Pregled prodavnice
+          </button>
+        </div>
+      </div>
+
+      <!-- Glavna kartica Admin panela -->
+      <div class="card-box">
+        <div class="admin-header-bar">
+          <div>
+            <h2 style="font-size:1.3rem;font-weight:800;">⚙️ Administratorski panel — Majstor u Kući Niš</h2>
+            <p style="font-size:0.84rem;color:var(--text-muted);">Upravljanje artiklima, kategorijama, porudžbinama, CSV uvozom i temom sajta.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm" onclick="exportJsonBackup()">⬇️ Bekap JSON</button>
+            <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+              ⬆️ Uvezi JSON
+              <input type="file" accept=".json,application/json" class="hidden" onchange="importJsonBackup(event)" />
+            </label>
+            <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+              📄 Uvezi CSV lager
+              <input type="file" accept=".csv,text/csv" class="hidden" onchange="importCsvProducts(event)" />
+            </label>
+            <button type="button" class="btn btn-danger btn-sm" onclick="logoutAdmin()">🚪 Odjavi se</button>
+          </div>
+        </div>
+
+        <div class="admin-tabs">
+          <button type="button" id="tab-btn-products" class="btn btn-primary btn-sm" onclick="switchAdminTab('products')">📦 Artikli i kategorije</button>
+          <button type="button" id="tab-btn-orders" class="btn btn-outline btn-sm" onclick="switchAdminTab('orders')">🧾 Porudžbine (<span id="orders-tab-count">0</span>)</button>
+          <button type="button" id="tab-btn-ui" class="btn btn-outline btn-sm" onclick="switchAdminTab('ui')">🎨 Izgled sajta (UI & Tema)</button>
+          <button type="button" id="tab-btn-security" class="btn btn-outline btn-sm" onclick="switchAdminTab('security')">🔐 Lozinka i hosting uputstvo</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: ARTIKLI I KATEGORIJE -->
+      <div id="admin-tab-products">
+        <div class="admin-grid-2">
+          <!-- Forma za dodavanje/izmenu artikla -->
+          <div class="card-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 id="prod-form-title" style="font-size:1.08rem;font-weight:800;">➕ Dodaj novi artikal</h3>
+              <button type="button" id="cancel-edit-btn" class="btn btn-outline btn-sm hidden" onclick="resetProductForm()">✕ Otkaži izmenu</button>
+            </div>
+
+            <form id="product-form" onsubmit="saveProductForm(event)" style="display:grid;gap:12px;">
+              <input type="hidden" id="edit-prod-id" value="" />
+
+              <div class="form-row-2">
+                <div>
+                  <label class="label" for="f-name">Naziv artikla / usluge *</label>
+                  <input id="f-name" class="input" type="text" required placeholder="npr. VOX Bojler 80L WH80M0" />
+                </div>
+                <div>
+                  <label class="label" for="f-sku">SKU šifra *</label>
+                  <input id="f-sku" class="input" type="text" required placeholder="npr. 5000837" />
+                </div>
+              </div>
+
+              <div class="form-row-3">
+                <div>
+                  <label class="label" for="f-price">Cena (RSD) *</label>
+                  <input id="f-price" class="input" type="number" min="0" step="1" required placeholder="15490" />
+                </div>
+                <div>
+                  <label class="label" for="f-main-cat">Glavna kategorija *</label>
+                  <select id="f-main-cat" class="select" onchange="populateFormSubcats()"></select>
+                </div>
+                <div>
+                  <label class="label" for="f-sub-cat">Potkategorija *</label>
+                  <select id="f-sub-cat" class="select"></select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div>
+                  <label class="label" for="f-stock">Dostupnost na lageru</label>
+                  <select id="f-stock" class="select">
+                    <option value="true">✅ Na stanju</option>
+                    <option value="false">⏳ Na upit / Nema na stanju</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="label" for="f-img-url">URL slike (opciono)</label>
+                  <input id="f-img-url" class="input" type="text" placeholder="https://..." oninput="handleUrlImageInput(this.value)" />
+                </div>
+              </div>
+
+              <div>
+                <label class="label" for="f-desc">Detaljan opis artikla</label>
+                <textarea id="f-desc" class="textarea" rows="3" placeholder="Tehničke karakteristike, dimenzije, garancija, napomena za montažu..."></textarea>
+              </div>
+
+              <div style="background:#F8FAFC;border:1px solid var(--border);border-radius:var(--btn-radius);padding:12px;">
+                <label class="label" for="f-img-file">Otpremi sliku sa računara/telefona (automatska optimizacija za hosting)</label>
+                <input id="f-img-file" type="file" accept="image/*" onchange="handleCompressedImageUpload(event)" style="font-size:0.82rem;margin-bottom:10px;" />
+
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <img id="f-img-preview" src="" alt="Pregled" style="width:68px;height:68px;object-fit:cover;border-radius:10px;border:1px solid var(--border);background:#fff;" />
+                  <div style="font-size:0.78rem;color:var(--text-muted);">
+                    <strong style="color:var(--text-main);display:block;">Pregled fotografije artikla</strong>
+                    Slika se automatski optimizuje (max 700px) kako bi vaš <code>index.html</code> ostao brz na hostingu.
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-accent">💾 Sačuvaj artikal</button>
+            </form>
+          </div>
+
+          <!-- Upravljanje kategorijama -->
+          <div class="card-box">
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:12px;">🗂️ Kategorije i potkategorije</h3>
+
+            <form onsubmit="addMainCategory(event)" style="display:flex;gap:8px;margin-bottom:12px;">
+              <input id="new-main-cat" class="input" type="text" required placeholder="Nova glavna kategorija..." />
+              <button type="submit" class="btn btn-primary btn-sm">+ Dodaj</button>
+            </form>
+
+            <form onsubmit="addSubCategory(event)" style="background:#F8FAFC;border:1px solid var(--border);border-radius:var(--btn-radius);padding:10px;margin-bottom:14px;">
+              <label class="label" for="target-main-cat">Dodaj potkategoriju u:</label>
+              <select id="target-main-cat" class="select" style="margin-bottom:8px;"></select>
+              <div style="display:flex;gap:8px;">
+                <input id="new-sub-cat" class="input" type="text" required placeholder="Naziv potkategorije..." />
+                <button type="submit" class="btn btn-accent btn-sm">+ Dodaj</button>
+              </div>
+            </form>
+
+            <div id="admin-cat-tree" style="max-height:360px;overflow-y:auto;display:grid;gap:8px;"></div>
+          </div>
+        </div>
+
+        <!-- Tabela artikala -->
+        <div class="card-box">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+            <h3 style="font-size:1.08rem;font-weight:800;">📋 Spisak svih artikala (<span id="admin-total-prods">0</span>)</h3>
+            <input id="admin-table-search" class="input" style="max-width:300px;" type="text" placeholder="Pretraži u tabeli..." oninput="renderAdminProductsTable()" />
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Slika</th>
+                  <th>SKU</th>
+                  <th>Naziv</th>
+                  <th>Kategorija / Potkategorija</th>
+                  <th>Cena</th>
+                  <th>Stanje</th>
+                  <th style="text-align:right;">Akcije</th>
+                </tr>
+              </thead>
+              <tbody id="admin-products-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: PORUDŽBINE -->
+      <div id="admin-tab-orders" class="hidden">
+        <div class="card-box">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+            <div>
+              <h3 style="font-size:1.08rem;font-weight:800;">🧾 Pristigle porudžbine i upiti kupaca</h3>
+              <p style="font-size:0.82rem;color:var(--text-muted);">Sve porudžbine poslate preko korpe čuvaju se ovde, a kupac ih može poslati i direktno na vaš email.</p>
+            </div>
+          </div>
+          <div id="admin-orders-list" style="display:grid;gap:12px;"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: IZGLED SAJTA (UI & TEMA) -->
+      <div id="admin-tab-ui" class="hidden">
+        <div class="admin-grid-2">
+          <div class="card-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="font-size:1.08rem;font-weight:800;">🎨 Boje, teme i raspored</h3>
+              <button type="button" class="btn btn-outline btn-sm" onclick="resetUiTheme()">↺ Vrati podrazumevano</button>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="applyThemePreset('classic')">🔵 Teget</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="applyThemePreset('red')">🔴 Crvena</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="applyThemePreset('green')">🟢 Zelena</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="applyThemePreset('dark')">⚫ Antracit</button>
+            </div>
+
+            <div class="form-row-2" style="margin-bottom:14px;">
+              <div>
+                <label class="label">Glavna boja zaglavlja</label>
+                <input id="ui-primary" type="color" class="input" style="height:42px;padding:4px;" oninput="setUiProp('primary', this.value)" />
+              </div>
+              <div>
+                <label class="label">Akcentna boja dugmadi i cena</label>
+                <input id="ui-accent" type="color" class="input" style="height:42px;padding:4px;" oninput="setUiProp('accent', this.value)" />
+              </div>
+              <div>
+                <label class="label">Pozadina stranice</label>
+                <input id="ui-bg" type="color" class="input" style="height:42px;padding:4px;" oninput="setUiProp('bg', this.value)" />
+              </div>
+              <div>
+                <label class="label">Pozadina kartica</label>
+                <input id="ui-cardBg" type="color" class="input" style="height:42px;padding:4px;" oninput="setUiProp('cardBg', this.value)" />
+              </div>
+            </div>
+
+            <div class="form-row-2" style="margin-bottom:14px;">
+              <div>
+                <label class="label">Prikaz artikala</label>
+                <select id="ui-layoutStyle" class="select" onchange="setUiProp('layoutStyle', this.value)">
+                  <option value="grid">Mreža (Kartice)</option>
+                  <option value="list">Lista (Redovi)</option>
+                </select>
+              </div>
+              <div>
+                <label class="label">Broj kolona (Mreža)</label>
+                <select id="ui-gridCols" class="select" onchange="setUiProp('gridCols', Number(this.value))">
+                  <option value="2">2 kolone</option>
+                  <option value="3">3 kolone</option>
+                  <option value="4">4 kolone (standardno)</option>
+                  <option value="5">5 kolona</option>
+                </select>
+              </div>
+              <div>
+                <label class="label">Pozicija menija kategorija</label>
+                <select id="ui-menuPos" class="select" onchange="setUiProp('menuPos', this.value)">
+                  <option value="top">Horizontalno gore</option>
+                  <option value="sidebar">Bočni meni levo</option>
+                </select>
+              </div>
+              <div>
+                <label class="label">Tekst dugmeta na kartici</label>
+                <select id="ui-ctaText" class="select" onchange="setUiProp('ctaText', this.value)">
+                  <option value="+ Dodaj u korpu">+ Dodaj u korpu</option>
+                  <option value="🛒 Poruči">🛒 Poruči</option>
+                  <option value="📩 Pošalji upit">📩 Pošalji upit</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-box">
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:14px;">✍️ Tekstovi zaglavlja i Hero banera</h3>
+            <div style="display:grid;gap:12px;">
+              <div>
+                <label class="label">Gornja info traka</label>
+                <input id="ui-topBanner" class="input" type="text" oninput="setUiProp('topBanner', this.value)" />
+              </div>
+              <div class="form-row-2">
+                <div>
+                  <label class="label">Naziv radnje</label>
+                  <input id="ui-brandTitle" class="input" type="text" oninput="setUiProp('brandTitle', this.value)" />
+                </div>
+                <div>
+                  <label class="label">Oznaka grada</label>
+                  <input id="ui-brandCity" class="input" type="text" oninput="setUiProp('brandCity', this.value)" />
+                </div>
+              </div>
+              <div>
+                <label class="label">Podnaslov ispod logotipa</label>
+                <input id="ui-brandSub" class="input" type="text" oninput="setUiProp('brandSub', this.value)" />
+              </div>
+              <div>
+                <label class="label">Naslov Hero banera</label>
+                <input id="ui-heroTitle" class="input" type="text" oninput="setUiProp('heroTitle', this.value)" />
+              </div>
+              <div>
+                <label class="label">Opisni tekst Hero banera</label>
+                <textarea id="ui-heroDesc" class="textarea" rows="3" oninput="setUiProp('heroDesc', this.value)"></textarea>
+              </div>
+              <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;font-weight:700;cursor:pointer;">
+                <input id="ui-showHero" type="checkbox" onchange="setUiProp('showHero', this.checked)" />
+                Prikaži Hero baner na početnoj stranici
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: LOZINKA I UPUTSTVO ZA HOSTING -->
+      <div id="admin-tab-security" class="hidden">
+        <div class="admin-grid-2">
+          <div class="card-box">
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:10px;">🔐 Promena administratorske lozinke</h3>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:14px;">
+              Podrazumevana lozinka je <code>majstor2026</code>. Promenite je i zatim preuzmite novi <code>index.html</code> za hosting.
+            </p>
+            <form onsubmit="changeAdminPassword(event)" style="display:grid;gap:12px;max-width:380px;">
+              <div>
+                <label class="label" for="new-admin-pass">Nova lozinka</label>
+                <input id="new-admin-pass" class="input" type="password" required minlength="4" placeholder="Unesite novu lozinku" />
+              </div>
+              <button type="submit" class="btn btn-primary">Sačuvaj novu lozinku</button>
+            </form>
+          </div>
+
+          <div class="card-box">
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:10px;">🌐 Kako postaviti sajt na hosting (3 koraka)</h3>
+            <ol style="padding-left:18px;font-size:0.86rem;color:#334155;display:grid;gap:8px;">
+              <li>U ovom panelu unesite sve artikle, slike, cene i prilagodite boje/tekstove po želji.</li>
+              <li>Kliknite narandžasto dugme <strong>„📦 Preuzmi gotov index.html za hosting”</strong> na vrhu ove stranice.</li>
+              <li>Ulogujte se na vaš hosting (cPanel → File Manager → <code>public_html</code> ili preko FTP-a) i otpremite preuzeti <code>index.html</code> fajl. Sajt je odmah aktivan!</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FUTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>MAJSTOR U KUĆI — NIŠ</h4>
+          <p style="line-height:1.6;">
+            Specijalizovana prodavnica vodomaterijala, sanitarija, bojlera, elektromaterijala, rasvete i alata u Nišu. Ovlašćeni servis za Metalac, Termorad i Elit bojlere.
+          </p>
+        </div>
+        <div>
+          <h4>Naše radnje u Nišu</h4>
+          <ul style="list-style:none;display:grid;gap:6px;">
+            <li>📍 Branka Miljkovića 104, Niš</li>
+            <li>📍 7. jula 35, Niš</li>
+            <li>📍 TC Roda, 1. sprat, Niš</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt i radno vreme</h4>
+          <ul style="list-style:none;display:grid;gap:6px;">
+            <li>📞 Telefon: <a href="tel:0638458443" style="color:#FDBA74;font-weight:700;">0638 458 443</a></li>
+            <li>✉️ E-mail: <a href="mailto:majstorukucinis@gmail.com" style="color:#FDBA74;font-weight:700;">majstorukucinis@gmail.com</a></li>
+            <li>🕒 Pon – Pet: 08:00 – 20:00h | Subota: 08:00 – 15:00h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Majstor u Kući Niš. Sva prava zadržana.</span>
+        <span>Brza dostava na teritoriji Niša i Srbije</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: DETALJI ARTIKLA -->
+  <div id="product-modal" class="backdrop hidden" onclick="if(event.target===this) closeProductModal()">
+    <div class="modal">
+      <button type="button" onclick="closeProductModal()" style="position:absolute;top:16px;right:16px;font-size:1.3rem;font-weight:800;color:var(--text-muted);">✕</button>
+      <div id="product-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: ADMIN PRIJAVA -->
+  <div id="login-modal" class="backdrop hidden" onclick="if(event.target===this) closeLoginModal()">
+    <div class="modal" style="max-width:400px;">
+      <button type="button" onclick="closeLoginModal()" style="position:absolute;top:14px;right:14px;font-size:1.2rem;font-weight:800;color:var(--text-muted);">✕</button>
+      <h3 style="font-size:1.15rem;font-weight:800;margin-bottom:6px;">🔐 Prijava administratora</h3>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:14px;">
+        Unesite administratorsku lozinku za upravljanje artiklima, cenama i izgledom prodavnice.
+      </p>
+      <form onsubmit="submitAdminLogin(event)" style="display:grid;gap:12px;">
+        <div>
+          <label class="label" for="login-pass-input">Lozinka</label>
+          <input id="login-pass-input" class="input" type="password" required placeholder="Podrazumevano: majstor2026" />
+        </div>
+        <button type="submit" class="btn btn-accent">Prijavi se u Admin panel</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ZAKAZIVANJE SERVISA / MONTAŽE -->
+  <div id="service-modal" class="backdrop hidden" onclick="if(event.target===this) closeServiceModal()">
+    <div class="modal" style="max-width:480px;">
+      <button type="button" onclick="closeServiceModal()" style="position:absolute;top:14px;right:14px;font-size:1.2rem;font-weight:800;color:var(--text-muted);">✕</button>
+      <h3 style="font-size:1.15rem;font-weight:800;margin-bottom:6px;">🛠️ Zakazivanje servisa ili montaže (Niš)</h3>
+      <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:14px;">
+        Ovlašćeni servis za <strong>Metalac, Termorad i Elit</strong> bojlere, vodovodne i elektro instalacije.
+      </p>
+      <form onsubmit="submitServiceRequest(event)" style="display:grid;gap:10px;">
+        <div>
+          <label class="label">Ime i prezime *</label>
+          <input id="srv-name" class="input" type="text" required placeholder="Vaše ime i prezime" />
+        </div>
+        <div>
+          <label class="label">Kontakt telefon *</label>
+          <input id="srv-phone" class="input" type="tel" required placeholder="06x xxx xxxx" />
+        </div>
+        <div>
+          <label class="label">Adresa u Nišu *</label>
+          <input id="srv-address" class="input" type="text" required placeholder="Ulica i broj, Niš" />
+        </div>
+        <div>
+          <label class="label">Opis kvara ili potrebne montaže *</label>
+          <textarea id="srv-note" class="textarea" rows="3" required placeholder="npr. Zamena grejača na bojleru Termorad 80L..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-accent">📩 Pošalji zahtev za servis</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FIOKA KORPE I PORUDŽBINE -->
+  <div id="cart-drawer" class="drawer-backdrop hidden" onclick="if(event.target===this) closeCartDrawer()">
+    <div class="drawer">
+      <div class="drawer-head">
+        <strong>🧺 Vaša korpa i porudžbina</strong>
+        <button type="button" onclick="closeCartDrawer()" style="color:#fff;font-size:1.2rem;font-weight:800;">✕</button>
+      </div>
+      <div id="cart-drawer-body" class="drawer-body"></div>
+      <div id="cart-drawer-foot" class="drawer-foot"></div>
+    </div>
+  </div>
+
+  <!-- UGRAĐENI PODACI PRODAVNICE (AUTOMATSKI SE AŽURIRAJU PRI IZVOZU ZA HOSTING) -->
+  <script id="embedded-store-data" type="application/json">
+  {
+    "adminPassword": "majstor2026",
+    "ui": {
+      "primary": "#0F2544",
+      "accent": "#EA4C1E",
+      "bg": "#F4F6F9",
+      "cardBg": "#FFFFFF",
+      "topBanner": "Besplatna dostava preko 10.000 RSD | Ovlašćeni servis Metalac, Termorad, Elit",
+      "brandTitle": "MAJSTOR U KUĆI",
+      "brandCity": "NIŠ",
+      "brandSub": "Vodomaterijal, elektromaterijal, bojleri, alati i servis",
+      "heroTitle": "Sve za instalacije, kupatilo, rasvetu i dom na jednom mestu u Nišu",
+      "heroDesc": "Preko 5.000 artikala vodomaterijala, sanitarija, bojlera, elektromaterijala i profesionalnog alata. Poručite online uz brzu dostavu na adresu ili preuzmite istog dana u jednoj od naše 3 radnje u Nišu.",
+      "showHero": true,
+      "layoutStyle": "grid",
+      "gridCols": 4,
+      "menuPos": "top",
+      "ctaText": "+ Dodaj u korpu"
+    },
+    "categories": {
+      "Servis": ["Montaže", "Vodovodno", "Električno", "Servis bojlera Metalac/Termorad/Elit"],
+      "Rasveta": ["LED paneli", "LED sijalice", "LED cevi", "Reflektori"],
+      "Elektromaterijal": ["Grejači i gumice bojlera", "Osigurači i sklopke", "Kablovi", "Produžni kablovi i adapteri", "Indikator kupatila"],
+      "Aparati": ["Bojleri", "Grejna tehnika", "Mali kućni aparati"],
+      "Alati": ["Ručni alati", "Električni alati", "Potrošni materijal", "Zaštitne rukavice", "Molersko-farbarski alati"],
+      "Vodomaterijal": ["Ventili i fitinzi", "Cevi i spojnice", "Sifoni i odvodi"],
+      "Sanitarije i slavine": ["Slavine za sudoperu", "Slavine za kadu i tuš", "Kupatilska galanterija"],
+      "Boje i lakovi": ["Silikoni i pur pene", "Boje i premazi", "Lepkovi"]
+    },
+    "products": [
+      {
+        "id": "p-1",
+        "name": "VOX Bojler 80L WH80M0",
+        "sku": "5000837",
+        "price": 15250,
+        "mainCategory": "Aparati",
+        "subCategory": "Bojleri",
+        "inStock": true,
+        "description": "Akumulacioni bojler zapremine 80L, snaga grejača 2000W, emajlirani kazan sa magnezijumskom anodom. Mogućnost ovlašćene montaže na teritoriji Niša.",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Crect x='225' y='55' width='150' height='275' rx='36' fill='%23FFFFFF' stroke='%230F2544' stroke-width='8'/%3E%3Ccircle cx='300' cy='255' r='22' fill='%23EA4C1E'/%3E%3Cpath d='M265 330v32M335 330v32' stroke='%230F2544' stroke-width='8' stroke-linecap='round'/%3E%3Ctext x='300' y='395' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3EVOX BOJLER 80L%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "id": "p-2",
+        "name": "Termaks protočna slavina Zona TX07S",
+        "sku": "5001204",
+        "price": 5820,
+        "mainCategory": "Sanitarije i slavine",
+        "subCategory": "Slavine za sudoperu",
+        "inStock": true,
+        "description": "Protočna grejna slavina za brzu toplu vodu bez centralnog bojlera, idealna za kuhinje, radionice i vikendice.",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Cpath d='M220 310h160v26H220z' fill='%230F2544'/%3E%3Cpath d='M285 310V165c0-42 65-42 65 0v35' fill='none' stroke='%23334155' stroke-width='18' stroke-linecap='round'/%3E%3Ccircle cx='300' cy='240' r='16' fill='%23EA4C1E'/%3E%3Ctext x='300' y='385' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3EPROTO%C4%8CNA SLAVINA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "id": "p-3",
+        "name": "Sanitarni silikon beli i transparentni 280ml",
+        "sku": "5000890",
+        "price": 813,
+        "mainCategory": "Boje i lakovi",
+        "subCategory": "Silikoni i pur pene",
+        "inStock": true,
+        "description": "Visokokvalitetni trajno elastični vodootporni silikonski zaptivač sa zaštitom od buđi za kade, tuš kabine i sudopere.",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Crect x='255' y='125' width='90' height='215' rx='10' fill='%23FFFFFF' stroke='%230F2544' stroke-width='6'/%3E%3Cpolygon points='285,125 315,125 304,55 296,55' fill='%23EA4C1E'/%3E%3Ctext x='300' y='385' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3ESANITARNI SILIKON%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "id": "p-4",
+        "name": "Montaža i zamena velikog bojlera (Niš)",
+        "sku": "5000110",
+        "price": 6000,
+        "mainCategory": "Servis",
+        "subCategory": "Servis bojlera Metalac/Termorad/Elit",
+        "inStock": true,
+        "description": "Stručna demontaža starog bojlera, postavljanje novog bojlera do 120L, provera sigurnosnog ventila i elektro priključka na teritoriji Niša.",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Ccircle cx='300' cy='195' r='95' fill='%230F2544'/%3E%3Cpath d='M265 230l70-70M275 160l60 60' stroke='%23EA4C1E' stroke-width='16' stroke-linecap='round'/%3E%3Ctext x='300' y='365' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3ESERVIS I MONTA%C5%BDA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "id": "p-5",
+        "name": "LED panel nadgradni 24W 4000K",
+        "sku": "5001420",
+        "price": 1590,
+        "mainCategory": "Rasveta",
+        "subCategory": "LED paneli",
+        "inStock": true,
+        "description": "Štedljivi LED plafonski panel neutralno bele svetlosti (4000K), visokog lumenskog fluksa za stambene i poslovne prostore.",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Crect x='180' y='110' width='240' height='170' rx='18' fill='%23FFFFFF' stroke='%230F2544' stroke-width='8'/%3E%3Crect x='202' y='132' width='196' height='126' rx='10' fill='%23FEF3C7'/%3E%3Ctext x='300' y='355' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3ELED PANEL 24W%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "id": "p-6",
+        "name": "Grejač bojlera 2000W sa gumicom",
+        "sku": "5000612",
+        "price": 1350,
+        "mainCategory": "Elektromaterijal",
+        "subCategory": "Grejači i gumice bojlera",
+        "inStock": true,
+        "description": "Bakarni grejač 2kW sa zaptivnom gumicom za standardne bojlere (Metalac, Termorad, Elit, Gorenje).",
+        "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Cpath d='M250 300V145c0-35 100-35 100 0v155' fill='none' stroke='%23EA4C1E' stroke-width='16' stroke-linecap='round'/%3E%3Crect x='230' y='285' width='140' height='26' rx='8' fill='%230F2544'/%3E%3Ctext x='300' y='370' font-family='sans-serif' font-size='18' font-weight='bold' fill='%230F2544' text-anchor='middle'%3EGREJA%C4%8C BOJLERA 2kW%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    /* =========================================================================
+       STANJE APLIKACIJE I ČUVANJE PODATAKA
+       ========================================================================= */
+    const STORAGE_KEY = 'majstor_u_kuci_nis_prod_v1';
+    const AUTH_SESSION_KEY = 'majstor_u_kuci_admin_auth';
+    const FALLBACK_SVG = "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='420' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23EEF2F6'/%3E%3Ctext x='300' y='215' font-family='sans-serif' font-size='22' font-weight='bold' fill='%230F2544' text-anchor='middle'%3EMAJSTOR U KU%C4%86I NI%C5%A0%3C/text%3E%3C/svg%3E";
+
+    let state = {
+      adminPassword: 'majstor2026',
+      ui: {},
+      categories: {},
+      products: [],
+      orders: [],
+      cart: []
+    };
+
+    let isAdminLoggedIn = false;
+    let activeMainCat = 'SVE';
+    let activeSubCat = '';
+    let currentFormImg = FALLBACK_SVG;
+
+    function getEmbeddedDefaultData() {
+      try {
+        const el = document.getElementById('embedded-store-data');
+        return JSON.parse(el.textContent);
+      } catch (e) {
+        return { adminPassword: 'majstor2026', ui: {}, categories: { 'Opšte': ['Razno'] }, products: [] };
+      }
+    }
+
+    function initState() {
+      const embedded = getEmbeddedDefaultData();
+      state.adminPassword = embedded.adminPassword || 'majstor2026';
+      state.ui = { ...embedded.ui };
+      state.categories = JSON.parse(JSON.stringify(embedded.categories || {}));
+      state.products = JSON.parse(JSON.stringify(embedded.products || []));
+      state.orders = [];
+      state.cart = [];
+
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed.adminPassword) state.adminPassword = parsed.adminPassword;
+          if (parsed.ui) state.ui = { ...state.ui, ...parsed.ui };
+          if (parsed.categories && Object.keys(parsed.categories).length) state.categories = parsed.categories;
+          if (Array.isArray(parsed.products) && parsed.products.length) state.products = parsed.products;
+          if (Array.isArray(parsed.orders)) state.orders = parsed.orders;
+          if (Array.isArray(parsed.cart)) state.cart = parsed.cart;
+        }
+        isAdminLoggedIn = sessionStorage.getItem(AUTH_SESSION_KEY) === '1';
+      } catch (err) {
+        console.warn('Učitavanje iz memorije pregledača preskočeno:', err);
+      }
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          adminPassword: state.adminPassword,
+          ui: state.ui,
+          categories: state.categories,
+          products: state.products,
+          orders: state.orders,
+          cart: state.cart
+        }));
+      } catch (err) {
+        showToast('Memorija pregledača je puna — obavezno kliknite „Preuzmi gotov index.html za hosting” da sačuvate izmene!', true);
+      }
+    }
+
+    function showToast(msg, isError = false) {
+      const wrap = document.getElementById('toast-wrap');
+      const item = document.createElement('div');
+      item.className = 'toast' + (isError ? ' error' : '');
+      item.textContent = msg;
+      wrap.appendChild(item);
+      setTimeout(() => item.remove(), 3800);
+    }
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatRSD(val) {
+      return Number(val || 0).toLocaleString('sr-RS') + ' RSD';
+    }
+
+    /* =========================================================================
+       PRIMENA TEME I VIZUELNIH PODEŠAVANJA
+       ========================================================================= */
+    function shadeHex(hex, diff) {
+      let c = String(hex || '#0F2544').replace('#', '');
+      if (c.length === 3) c = c.split('').map(x => x + x).join('');
+      const n = parseInt(c, 16);
+      if (Number.isNaN(n)) return '#09182E';
+      const r = Math.max(0, Math.min(255, ((n >> 16) & 255) + diff));
+      const g = Math.max(0, Math.min(255, ((n >> 8) & 255) + diff));
+      const b = Math.max(0, Math.min(255, (n & 255) + diff));
+      return '#' + [r, g, b].map(v => v.toString(16).padStart(2, '0')).join('');
+    }
+
+    function applyUiTheme() {
+      const ui = state.ui;
+      const root = document.documentElement;
+      root.style.setProperty('--primary', ui.primary || '#0F2544');
+      root.style.setProperty('--primary-dark', shadeHex(ui.primary || '#0F2544', -22));
+      root.style.setProperty('--accent', ui.accent || '#EA4C1E');
+      root.style.setProperty('--accent-dark', shadeHex(ui.accent || '#EA4C1E', -22));
+      root.style.setProperty('--bg', ui.bg || '#F4F6F9');
+      root.style.setProperty('--card-bg', ui.cardBg || '#FFFFFF');
+
+      document.getElementById('ui-top-banner').textContent = ui.topBanner || '';
+      document.getElementById('ui-brand-title').textContent = ui.brandTitle || 'MAJSTOR U KUĆI';
+      document.getElementById('ui-brand-city').textContent = ui.brandCity || 'NIŠ';
+      document.getElementById('ui-brand-sub').textContent = ui.brandSub || '';
+      document.getElementById('ui-hero-title').textContent = ui.heroTitle || '';
+      document.getElementById('ui-hero-desc').textContent = ui.heroDesc || '';
+
+      const hero = document.getElementById('hero-section');
+      hero.classList.toggle('hidden', ui.showHero === false);
+
+      const topBar = document.getElementById('top-cat-bar');
+      const sidebar = document.getElementById('sidebar-cats');
+      const layout = document.getElementById('shop-layout');
+
+      if (ui.menuPos === 'sidebar') {
+        topBar.classList.add('hidden');
+        sidebar.classList.remove('hidden');
+        layout.classList.add('with-sidebar');
+      } else {
+        topBar.classList.remove('hidden');
+        sidebar.classList.add('hidden');
+        layout.classList.remove('with-sidebar');
+      }
+    }
+
+    /* =========================================================================
+       KATEGORIJE I KATALOG PRODAVNICE
+       ========================================================================= */
+    function renderCategoryNavigation() {
+      const cats = Object.keys(state.categories);
+      const topWrap = document.getElementById('top-cat-list');
+      const sideWrap = document.getElementById('sidebar-cat-list');
+      const mainSel = document.getElementById('filter-main-cat');
+
+      let topHtml = `<button type="button" class="cat-tab ${activeMainCat === 'SVE' ? 'active' : ''}" onclick="selectCategory('SVE')">Svi proizvodi (${state.products.length})</button>`;
+      let sideHtml = `<button type="button" class="sidebar-item ${activeMainCat === 'SVE' ? 'active' : ''}" onclick="selectCategory('SVE')"><span>Svi proizvodi</span><span>${state.products.length}</span></button>`;
+      let selHtml = `<option value="SVE">Sve kategorije</option>`;
+
+      cats.forEach(c => {
+        const count = state.products.filter(p => p.mainCategory === c).length;
+        const safeC = esc(c).replace(/'/g, "\\'");
+        topHtml += `<button type="button" class="cat-tab ${activeMainCat === c ? 'active' : ''}" onclick="selectCategory('${safeC}')">${esc(c)}</button>`;
+        sideHtml += `<button type="button" class="sidebar-item ${activeMainCat === c ? 'active' : ''}" onclick="selectCategory('${safeC}')"><span>${esc(c)}</span><span>${count}</span></button>`;
+        selHtml += `<option value="${esc(c)}" ${activeMainCat === c ? 'selected' : ''}>${esc(c)}</option>`;
+      });
+
+      topWrap.innerHTML = topHtml;
+      sideWrap.innerHTML = sideHtml;
+      mainSel.innerHTML = selHtml;
+      populateFilterSubcats();
+    }
+
+    function populateFilterSubcats() {
+      const subSel = document.getElementById('filter-sub-cat');
+      const chipsWrap = document.getElementById('sub-chips-wrap');
+
+      if (activeMainCat === 'SVE' || !state.categories[activeMainCat]) {
+        subSel.innerHTML = `<option value="">Sve potkategorije</option>`;
+        chipsWrap.innerHTML = '';
+        activeSubCat = '';
+        return;
+      }
+
+      const subs = state.categories[activeMainCat] || [];
+      subSel.innerHTML = `<option value="">Sve u „${esc(activeMainCat)}”</option>` +
+        subs.map(s => `<option value="${esc(s)}" ${activeSubCat === s ? 'selected' : ''}>${esc(s)}</option>`).join('');
+
+      chipsWrap.innerHTML = `<button type="button" class="chip ${activeSubCat === '' ? 'active' : ''}" onclick="selectSubcategory('')">Sve</button>` +
+        subs.map(s => {
+          const safeS = esc(s).replace(/'/g, "\\'");
+          return `<button type="button" class="chip ${activeSubCat === s ? 'active' : ''}" onclick="selectSubcategory('${safeS}')">${esc(s)}</button>`;
+        }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeMainCat = cat;
+      activeSubCat = '';
+      renderCategoryNavigation();
+      renderCatalog();
+    }
+
+    function onMainCategorySelectChange() {
+      activeMainCat = document.getElementById('filter-main-cat').value;
+      activeSubCat = '';
+      renderCategoryNavigation();
+      renderCatalog();
+    }
+
+    function selectSubcategory(sub) {
+      activeSubCat = sub;
+      document.getElementById('filter-sub-cat').value = sub;
+      populateFilterSubcats();
+      renderCatalog();
+    }
+
+    function onGlobalSearchInput(val) {
+      document.getElementById('filter-search').value = val;
+      renderCatalog();
+    }
+
+    function syncSearchAndRender(val) {
+      document.getElementById('global-search').value = val;
+      renderCatalog();
+    }
+
+    function resetFilters() {
+      activeMainCat = 'SVE';
+      activeSubCat = '';
+      document.getElementById('global-search').value = '';
+      document.getElementById('filter-search').value = '';
+      document.getElementById('filter-sort').value = 'featured';
+      renderCategoryNavigation();
+      renderCatalog();
+    }
+
+    function scrollToCatalog() {
+      document.getElementById('catalog-anchor').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById('filter-search').value || '').trim().toLowerCase();
+      activeSubCat = document.getElementById('filter-sub-cat').value;
+      const sortBy = document.getElementById('filter-sort').value;
+
+      let list = state.products.filter(p => {
+        if (activeMainCat !== 'SVE' && p.mainCategory !== activeMainCat) return false;
+        if (activeSubCat && p.subCategory !== activeSubCat) return false;
+        if (q) {
+          const text = `${p.name} ${p.sku} ${p.mainCategory} ${p.subCategory} ${p.description}`.toLowerCase();
+          if (!text.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sortBy === 'price-asc') list.sort((a, b) => Number(a.price) - Number(b.price));
+      if (sortBy === 'price-desc') list.sort((a, b) => Number(b.price) - Number(a.price));
+      if (sortBy === 'name-asc') list.sort((a, b) => a.name.localeCompare(b.name, 'sr'));
+
+      document.getElementById('catalog-counter').innerHTML =
+        `Prikazano <strong>${list.length}</strong> od ukupno <strong>${state.products.length}</strong> artikala`;
+
+      const container = document.getElementById('products-container');
+      const cols = state.ui.gridCols || 4;
+      const isList = state.ui.layoutStyle === 'list';
+      container.className = `products-grid cols-${cols}` + (isList ? ' layout-list' : '');
+
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="card-box" style="grid-column:1/-1;text-align:center;padding:42px 20px;">
+            <div style="font-size:2rem;margin-bottom:8px;">🔍</div>
+            <h3 style="margin-bottom:6px;">Nema artikala za izabrani filter</h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:14px;">Pokušajte sa drugim pojmom ili prikažite celu ponudu.</p>
+            <button type="button" class="btn btn-accent" onclick="resetFilters()">Prikaži sve artikle</button>
+          </div>
+        `;
+        return;
+      }
+
+      const ctaLabel = state.ui.ctaText || '+ Dodaj u korpu';
+      container.innerHTML = list.map(p => {
+        const inStock = p.inStock !== false;
+        return `
+          <article class="product-card">
+            <div class="product-media" onclick="openProductModal('${esc(p.id)}')">
+              <img src="${esc(p.image || FALLBACK_SVG)}" alt="${esc(p.name)}" onerror="this.onerror=null;this.src='${FALLBACK_SVG}';" />
+              <span class="badge-sku">SKU: ${esc(p.sku)}</span>
+              <span class="badge-stock ${inStock ? 'in' : 'out'}">${inStock ? 'Na stanju' : 'Na upit'}</span>
+            </div>
+            <div class="product-body">
+              <div>
+                <div class="product-cat">${esc(p.mainCategory)} • ${esc(p.subCategory)}</div>
+                <h3 class="product-title" onclick="openProductModal('${esc(p.id)}')">${esc(p.name)}</h3>
+                <p class="product-desc">${esc(p.description || '')}</p>
+              </div>
+              <div class="product-footer">
+                <div>
+                  <div class="price-label">Maloprodajna cena</div>
+                  <div class="price-value">${formatRSD(p.price)}</div>
+                </div>
+                <button type="button" class="btn btn-accent btn-sm" onclick="addToCart('${esc(p.id)}')">${esc(ctaLabel)}</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openProductModal(id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      const inStock = p.inStock !== false;
+      document.getElementById('product-modal-content').innerHTML = `
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-items:start;">
+          <div style="background:#F8FAFC;border-radius:var(--btn-radius);overflow:hidden;border:1px solid var(--border);">
+            <img src="${esc(p.image || FALLBACK_SVG)}" alt="${esc(p.name)}" style="width:100%;max-height:300px;object-fit:cover;" />
+          </div>
+          <div>
+            <div style="font-size:0.75rem;font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:4px;">
+              ${esc(p.mainCategory)} • ${esc(p.subCategory)}
+            </div>
+            <h3 style="font-size:1.3rem;font-weight:800;margin-bottom:6px;">${esc(p.name)}</h3>
+            <div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:12px;">
+              Šifra (SKU): <strong>${esc(p.sku)}</strong> • Status: <strong>${inStock ? '✅ Na stanju u Nišu' : '⏳ Dostupno na upit'}</strong>
+            </div>
+            <div style="font-size:1.5rem;font-weight:800;color:var(--primary);margin-bottom:12px;">
+              ${formatRSD(p.price)}
+            </div>
+            <p style="font-size:0.9rem;color:#334155;line-height:1.6;margin-bottom:18px;">
+              ${esc(p.description || 'Kontaktirajte nas na 0638 458 443 za dodatne tehničke informacije.')}
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button type="button" class="btn btn-accent" onclick="addToCart('${esc(p.id)}');closeProductModal();">🧺 Dodaj u korpu</button>
+              <a href="tel:0638458443" class="btn btn-outline">📞 Pozovi 0638 458 443</a>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById('product-modal').classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      document.getElementById('product-modal').classList.add('hidden');
+    }
+
+    /* =========================================================================
+       KORPA I SLANJE PORUDŽBINE
+       ========================================================================= */
+    function updateCartBadge() {
+      const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-count-badge').textContent = totalQty;
+    }
+
+    function addToCart(productId) {
+      const prod = state.products.find(p => p.id === productId);
+      if (!prod) return;
+      const existing = state.cart.find(c => c.productId === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ productId, qty: 1 });
+      }
+      persistState();
+      updateCartBadge();
+      showToast(`Dodato u korpu: ${prod.name}`);
+    }
+
+    function changeCartQty(productId, delta) {
+      const idx = state.cart.findIndex(c => c.productId === productId);
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      persistState();
+      updateCartBadge();
+      renderCartDrawer();
+    }
+
+    function openCartDrawer() {
+      renderCartDrawer();
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+
+    function renderCartDrawer() {
+      const body = document.getElementById('cart-drawer-body');
+      const foot = document.getElementById('cart-drawer-foot');
+
+      if (!state.cart.length) {
+        body.innerHTML = `
+          <div style="text-align:center;padding:48px 12px;color:var(--text-muted);">
+            <div style="font-size:2.4rem;margin-bottom:8px;">🧺</div>
+            <strong style="display:block;color:var(--text-main);margin-bottom:6px;">Vaša korpa je trenutno prazna</strong>
+            <p style="font-size:0.85rem;">Dodajte artikle iz kataloga kako biste poslali porudžbinu ili upit.</p>
+          </div>
+        `;
+        foot.innerHTML = `<button type="button" class="btn btn-primary" style="width:100%;" onclick="closeCartDrawer()">Nazad u prodavnicu</button>`;
+        return;
+      }
+
+      let total = 0;
+      const itemsHtml = state.cart.map(item => {
+        const p = state.products.find(x => x.id === item.productId);
+        if (!p) return '';
+        const lineSum = Number(p.price) * item.qty;
+        total += lineSum;
+        return `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);">
+            <div style="flex:1;">
+              <div style="font-weight:700;font-size:0.88rem;">${esc(p.name)}</div>
+              <div style="font-size:0.76rem;color:var(--text-muted);">SKU: ${esc(p.sku)} • ${formatRSD(p.price)} / kom</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="changeCartQty('${esc(p.id)}', -1)">−</button>
+              <strong style="min-width:20px;text-align:center;">${item.qty}</strong>
+              <button type="button" class="btn btn-outline btn-sm" onclick="changeCartQty('${esc(p.id)}', 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      body.innerHTML = `
+        <div style="margin-bottom:16px;">${itemsHtml}</div>
+        <form id="checkout-form" onsubmit="submitOrder(event)" style="display:grid;gap:10px;">
+          <h4 style="font-size:0.92rem;font-weight:800;">Podaci za porudžbinu</h4>
+          <div>
+            <label class="label">Ime i prezime *</label>
+            <input id="ord-name" class="input" type="text" required placeholder="Petar Petrović" />
+          </div>
+          <div>
+            <label class="label">Telefon *</label>
+            <input id="ord-phone" class="input" type="tel" required placeholder="06x xxx xxxx" />
+          </div>
+          <div>
+            <label class="label">Način preuzimanja *</label>
+            <select id="ord-delivery" class="select">
+              <option value="Dostava na adresu (Niš / Srbija)">🚚 Dostava na adresu</option>
+              <option value="Lično preuzimanje — Branka Miljkovića 104, Niš">📍 Lično: Branka Miljkovića 104, Niš</option>
+              <option value="Lično preuzimanje — 7. jula 35, Niš">📍 Lično: 7. jula 35, Niš</option>
+              <option value="Lično preuzimanje — TC Roda 1. sprat, Niš">📍 Lično: TC Roda 1. sprat, Niš</option>
+            </select>
+          </div>
+          <div>
+            <label class="label">Adresa za dostavu / napomena</label>
+            <input id="ord-address" class="input" type="text" placeholder="Ulica, broj, grad..." />
+          </div>
+        </form>
+      `;
+
+      foot.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <span style="font-weight:700;">Ukupno za uplatu:</span>
+          <strong style="font-size:1.2rem;color:var(--accent);">${formatRSD(total)}</strong>
+        </div>
+        <button type="submit" form="checkout-form" class="btn btn-accent" style="width:100%;margin-bottom:8px;">
+          ✅ Potvrdi porudžbinu i pošalji mejlom
+        </button>
+        <div style="font-size:0.74rem;color:var(--text-muted);text-align:center;">
+          Plaćanje pouzećem ili u radnji • Besplatna dostava preko 10.000 RSD
+        </div>
+      `;
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      const customerName = document.getElementById('ord-name').value.trim();
+      const customerPhone = document.getElementById('ord-phone').value.trim();
+      const delivery = document.getElementById('ord-delivery').value;
+      const address = document.getElementById('ord-address').value.trim();
+
+      let total = 0;
+      const lines = [];
+      const orderItems = [];
+
+      state.cart.forEach(item => {
+        const p = state.products.find(x => x.id === item.productId);
+        if (!p) return;
+        const sub = Number(p.price) * item.qty;
+        total += sub;
+        orderItems.push({ sku: p.sku, name: p.name, qty: item.qty, price: p.price });
+        lines.push(`- [${p.sku}] ${p.name} x${item.qty} = ${formatRSD(sub)}`);
+      });
+
+      const orderObj = {
+        id: 'ORD-' + Date.now().toString().slice(-6),
+        date: new Date().toLocaleString('sr-RS'),
+        customerName,
+        customerPhone,
+        delivery,
+        address,
+        items: orderItems,
+        total,
+        status: 'Novo'
+      };
+
+      state.orders.unshift(orderObj);
+      state.cart = [];
+      persistState();
+      updateCartBadge();
+
+      const emailBody = [
+        `NOVA PORUDŽBINA #${orderObj.id} — MAJSTOR U KUĆI NIŠ`,
+        `Kupac: ${customerName}`,
+        `Telefon: ${customerPhone}`,
+        `Preuzimanje: ${delivery}`,
+        `Adresa/Napomena: ${address || '-'}`,
+        ``,
+        `ARTIKLI:`,
+        ...lines,
+        ``,
+        `UKUPNO: ${formatRSD(total)}`
+      ].join('\n');
+
+      const mailtoUrl = `mailto:majstorukucinis@gmail.com?subject=${encodeURIComponent('Nova porudžbina #' + orderObj.id + ' - ' + customerName)}&body=${encodeURIComponent(emailBody)}`;
+
+      document.getElementById('cart-drawer-body').innerHTML = `
+        <div style="text-align:center;padding:24px 10px;">
+          <div style="font-size:2.6rem;margin-bottom:8px;">✅</div>
+          <h3 style="margin-bottom:6px;">Porudžbina #${orderObj.id} je zabeležena!</h3>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:16px;">
+            Kliknite dugme ispod da prosledite specifikaciju direktno na <strong>majstorukucinis@gmail.com</strong> ili pozovite <strong>0638 458 443</strong>.
+          </p>
+          <a href="${mailtoUrl}" class="btn btn-accent" style="width:100%;margin-bottom:10px;">✉️ Pošalji porudžbinu na E-mail</a>
+          <button type="button" class="btn btn-outline" style="width:100%;" onclick="copyOrderText(\`${esc(emailBody).replace(/`/g, '')}\`)">📋 Kopiraj tekst porudžbine</button>
+        </div>
+      `;
+      document.getElementById('cart-drawer-foot').innerHTML = `<button type="button" class="btn btn-primary" style="width:100%;" onclick="closeCartDrawer()">Zatvori</button>`;
+      showToast(`Porudžbina #${orderObj.id} je uspešno kreirana!`);
+    }
+
+    function copyOrderText(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast('Tekst porudžbine je kopiran!');
+    }
+
+    /* Zakazivanje servisa */
+    function openServiceModal() {
+      document.getElementById('service-modal').classList.remove('hidden');
+    }
+    function closeServiceModal() {
+      document.getElementById('service-modal').classList.add('hidden');
+    }
+    function submitServiceRequest(e) {
+      e.preventDefault();
+      const name = document.getElementById('srv-name').value.trim();
+      const phone = document.getElementById('srv-phone').value.trim();
+      const address = document.getElementById('srv-address').value.trim();
+      const note = document.getElementById('srv-note').value.trim();
+
+      const body = `ZAHTEV ZA SERVIS / MONTAŽU (NIŠ)\nIme: ${name}\nTelefon: ${phone}\nAdresa: ${address}\nOpis: ${note}`;
+      window.location.href = `mailto:majstorukucinis@gmail.com?subject=${encodeURIComponent('Zahtev za servis - ' + name)}&body=${encodeURIComponent(body)}`;
+      closeServiceModal();
+      showToast('Otvara se email klijent za slanje zahteva servisu!');
+    }
+
+    /* =========================================================================
+       ADMINISTRATORSKA PRIJAVA I NAVIGACIJA
+       ========================================================================= */
+    function updateAdminHeaderButton() {
+      const btn = document.getElementById('admin-header-btn');
+      const txt = document.getElementById('admin-header-btn-text');
+      if (isAdminLoggedIn) {
+        btn.classList.add('logged-in');
+        txt.textContent = '⚙️ Admin panel';
+      } else {
+        btn.classList.remove('logged-in');
+        txt.textContent = '🔒 Admin prijava';
+      }
+    }
+
+    function handleAdminHeaderClick() {
+      if (isAdminLoggedIn) {
+        switchToAdmin();
+      } else {
+        document.getElementById('login-pass-input').value = '';
+        document.getElementById('login-modal').classList.remove('hidden');
+      }
+    }
+
+    function closeLoginModal() {
+      document.getElementById('login-modal').classList.add('hidden');
+    }
+
+    function submitAdminLogin(e) {
+      e.preventDefault();
+      const pass = document.getElementById('login-pass-input').value;
+      if (pass === state.adminPassword) {
+        isAdminLoggedIn = true;
+        sessionStorage.setItem(AUTH_SESSION_KEY, '1');
+        closeLoginModal();
+        updateAdminHeaderButton();
+        switchToAdmin();
+        showToast('Uspešna prijava u Administratorski panel.');
+      } else {
+        showToast('Pogrešna administratorska lozinka!', true);
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      sessionStorage.removeItem(AUTH_SESSION_KEY);
+      updateAdminHeaderButton();
+      switchToStore();
+      showToast('Odjavljeni ste iz Admin panela.');
+    }
+
+    function switchToStore() {
+      document.getElementById('admin-view').classList.add('hidden');
+      document.getElementById('storefront-view').classList.remove('hidden');
+      applyUiTheme();
+      renderCategoryNavigation();
+      renderCatalog();
+    }
+
+    function switchToAdmin() {
+      if (!isAdminLoggedIn) return;
+      document.getElementById('storefront-view').classList.add('hidden');
+      document.getElementById('top-cat-bar').classList.add('hidden');
+      document.getElementById('admin-view').classList.remove('hidden');
+      renderAdminAll();
+    }
+
+    function switchAdminTab(tab) {
+      ['products', 'orders', 'ui', 'security'].forEach(t => {
+        document.getElementById('admin-tab-' + t).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById('tab-btn-' + t);
+        btn.className = t === tab ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm';
+      });
+    }
+
+    /* =========================================================================
+       ADMIN: UPRAVLJANJE ARTIKLIMA, SLIKAMA I KATEGORIJAMA
+       ========================================================================= */
+    function renderAdminAll() {
+      populateAdminCategorySelects();
+      renderAdminCategoryTree();
+      renderAdminProductsTable();
+      renderAdminOrders();
+      syncUiAdminInputs();
+      document.getElementById('f-img-preview').src = currentFormImg;
+    }
+
+    function populateAdminCategorySelects() {
+      const cats = Object.keys(state.categories);
+      const fMain = document.getElementById('f-main-cat');
+      const targetMain = document.getElementById('target-main-cat');
+      const opts = cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+      fMain.innerHTML = opts;
+      targetMain.innerHTML = opts;
+      populateFormSubcats();
+    }
+
+    function populateFormSubcats() {
+      const main = document.getElementById('f-main-cat').value;
+      const subs = state.categories[main] || ['Opšte'];
+      document.getElementById('f-sub-cat').innerHTML = subs.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
+    }
+
+    /* Automatska kompresija slike na Canvas-u pre čuvanja u base64 */
+    function handleCompressedImageUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        const img = new Image();
+        img.onload = function() {
+          const maxDim = 700;
+          let w = img.width;
+          let h = img.height;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) {
+              h = Math.round((h * maxDim) / w);
+              w = maxDim;
+            } else {
+              w = Math.round((w * maxDim) / h);
+              h = maxDim;
+            }
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, w, h);
+          currentFormImg = canvas.toDataURL('image/jpeg', 0.82);
+          document.getElementById('f-img-preview').src = currentFormImg;
+          document.getElementById('f-img-url').value = '';
+          showToast('Slika je učitana i optimizovana za hosting.');
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleUrlImageInput(url) {
+      const clean = url.trim();
+      if (clean) {
+        currentFormImg = clean;
+        document.getElementById('f-img-preview').src = clean;
+      }
+    }
+
+    function saveProductForm(e) {
+      e.preventDefault();
+      const editId = document.getElementById('edit-prod-id').value;
+      const prodData = {
+        id: editId || ('p-' + Date.now()),
+        name: document.getElementById('f-name').value.trim(),
+        sku: document.getElementById('f-sku').value.trim(),
+        price: Number(document.getElementById('f-price').value) || 0,
+        mainCategory: document.getElementById('f-main-cat').value,
+        subCategory: document.getElementById('f-sub-cat').value,
+        inStock: document.getElementById('f-stock').value === 'true',
+        description: document.getElementById('f-desc').value.trim(),
+        image: currentFormImg || FALLBACK_SVG
+      };
+
+      if (editId) {
+        const idx = state.products.findIndex(p => p.id === editId);
+        if (idx !== -1) state.products[idx] = prodData;
+        showToast('Artikal je uspešno izmenjen.');
+      } else {
+        state.products.unshift(prodData);
+        showToast('Novi artikal je dodat u katalog.');
+      }
+
+      persistState();
+      resetProductForm();
+      renderAdminProductsTable();
+    }
+
+    function editProduct(id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('edit-prod-id').value = p.id;
+      document.getElementById('prod-form-title').textContent = '✏️ Izmena artikla: ' + p.name;
+      document.getElementById('cancel-edit-btn').classList.remove('hidden');
+
+      document.getElementById('f-name').value = p.name;
+      document.getElementById('f-sku').value = p.sku;
+      document.getElementById('f-price').value = p.price;
+      document.getElementById('f-main-cat').value = p.mainCategory;
+      populateFormSubcats();
+      document.getElementById('f-sub-cat').value = p.subCategory;
+      document.getElementById('f-stock').value = p.inStock !== false ? 'true' : 'false';
+      document.getElementById('f-desc').value = p.description || '';
+      currentFormImg = p.image || FALLBACK_SVG;
+      document.getElementById('f-img-preview').src = currentFormImg;
+      document.getElementById('f-img-url').value = currentFormImg.startsWith('http') ? currentFormImg : '';
+
+      document.getElementById('product-form').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetProductForm() {
+      document.getElementById('product-form').reset();
+      document.getElementById('edit-prod-id').value = '';
+      document.getElementById('prod-form-title').textContent = '➕ Dodaj novi artikal';
+      document.getElementById('cancel-edit-btn').classList.add('hidden');
+      currentFormImg = FALLBACK_SVG;
+      document.getElementById('f-img-preview').src = currentFormImg;
+      populateFormSubcats();
+    }
+
+    function deleteProduct(id) {
+      state.products = state.products.filter(p => p.id !== id);
+      persistState();
+      renderAdminProductsTable();
+      showToast('Artikal je obrisan.');
+    }
+
+    function renderAdminProductsTable() {
+      const q = (document.getElementById('admin-table-search').value || '').trim().toLowerCase();
+      const filtered = state.products.filter(p =>
+        !q || `${p.name} ${p.sku} ${p.mainCategory} ${p.subCategory}`.toLowerCase().includes(q)
+      );
+      document.getElementById('admin-total-prods').textContent = state.products.length;
+
+      document.getElementById('admin-products-tbody').innerHTML = filtered.map(p => `
+        <tr>
+          <td><img src="${esc(p.image || FALLBACK_SVG)}" alt="" style="width:46px;height:46px;object-fit:cover;border-radius:8px;border:1px solid var(--border);" /></td>
+          <td><strong>${esc(p.sku)}</strong></td>
+          <td><strong>${esc(p.name)}</strong></td>
+          <td>${esc(p.mainCategory)} / <span style="color:var(--text-muted);">${esc(p.subCategory)}</span></td>
+          <td><strong>${formatRSD(p.price)}</strong></td>
+          <td>${p.inStock !== false ? '✅ Na stanju' : '⏳ Na upit'}</td>
+          <td style="text-align:right;white-space:nowrap;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="editProduct('${esc(p.id)}')">✏️ Izmeni</button>
+            <button type="button" class="btn btn-danger btn-sm" onclick="deleteProduct('${esc(p.id)}')">🗑️ Obriši</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    /* Upravljanje kategorijama */
+    function addMainCategory(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-main-cat').value.trim();
+      if (!name) return;
+      if (!state.categories[name]) {
+        state.categories[name] = ['Opšte'];
+        persistState();
+        populateAdminCategorySelects();
+        renderAdminCategoryTree();
+        showToast(`Dodata glavna kategorija: ${name}`);
+      }
+      document.getElementById('new-main-cat').value = '';
+    }
+
+    function addSubCategory(e) {
+      e.preventDefault();
+      const main = document.getElementById('target-main-cat').value;
+      const sub = document.getElementById('new-sub-cat').value.trim();
+      if (!main || !sub) return;
+      if (!state.categories[main].includes(sub)) {
+        state.categories[main].push(sub);
+        persistState();
+        populateFormSubcats();
+        renderAdminCategoryTree();
+        showToast(`Dodata potkategorija „${sub}” u ${main}`);
+      }
+      document.getElementById('new-sub-cat').value = '';
+    }
+
+    function deleteMainCategory(main) {
+      if (Object.keys(state.categories).length <= 1) {
+        showToast('Mora postojati bar jedna kategorija.', true);
+        return;
+      }
+      delete state.categories[main];
+      persistState();
+      populateAdminCategorySelects();
+      renderAdminCategoryTree();
+      showToast(`Obrisana kategorija: ${main}`);
+    }
+
+    function deleteSubCategory(main, sub) {
+      if ((state.categories[main] || []).length <= 1) {
+        showToast('Svaka kategorija mora imati bar jednu potkategoriju.', true);
+        return;
+      }
+      state.categories[main] = state.categories[main].filter(s => s !== sub);
+      persistState();
+      populateFormSubcats();
+      renderAdminCategoryTree();
+      showToast(`Obrisana potkategorija: ${sub}`);
+    }
+
+    function renderAdminCategoryTree() {
+      const wrap = document.getElementById('admin-cat-tree');
+      wrap.innerHTML = Object.entries(state.categories).map(([main, subs]) => {
+        const safeMain = esc(main).replace(/'/g, "\\'");
+        const chips = subs.map(s => {
+          const safeS = esc(s).replace(/'/g, "\\'");
+          return `<span class="chip" style="display:inline-flex;align-items:center;gap:6px;">${esc(s)} <button type="button" style="color:var(--danger);font-weight:800;" onclick="deleteSubCategory('${safeMain}','${safeS}')">×</button></span>`;
+        }).join('');
+        return `
+          <div style="border:1px solid var(--border);border-radius:var(--btn-radius);padding:10px;background:#F8FAFC;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong style="font-size:0.86rem;">📁 ${esc(main)}</strong>
+              <button type="button" style="color:var(--danger);font-size:0.75rem;font-weight:700;" onclick="deleteMainCategory('${safeMain}')">Obriši</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:5px;">${chips}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* Porudžbine u Adminu */
+    function renderAdminOrders() {
+      document.getElementById('orders-tab-count').textContent = state.orders.length;
+      const wrap = document.getElementById('admin-orders-list');
+      if (!state.orders.length) {
+        wrap.innerHTML = `<p style="color:var(--text-muted);font-size:0.88rem;">Još uvek nema zabeleženih porudžbina u ovoj sesiji.</p>`;
+        return;
+      }
+      wrap.innerHTML = state.orders.map((o, idx) => `
+        <div style="border:1px solid var(--border);border-radius:var(--btn-radius);padding:14px;background:#F8FAFC;">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:8px;">
+            <div>
+              <strong>#${esc(o.id)} — ${esc(o.customerName)}</strong> (${esc(o.customerPhone)})
+              <div style="font-size:0.78rem;color:var(--text-muted);">${esc(o.date)} • ${esc(o.delivery)} • ${esc(o.address)}</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <strong>${formatRSD(o.total)}</strong>
+              <select class="select" style="width:auto;padding:5px 10px;" onchange="changeOrderStatus(${idx}, this.value)">
+                <option value="Novo" ${o.status === 'Novo' ? 'selected' : ''}>🟡 Novo</option>
+                <option value="U obradi" ${o.status === 'U obradi' ? 'selected' : ''}>🔵 U obradi</option>
+                <option value="Isporučeno" ${o.status === 'Isporučeno' ? 'selected' : ''}>🟢 Isporučeno</option>
+              </select>
+            </div>
+          </div>
+          <div style="font-size:0.82rem;color:#334155;">
+            ${o.items.map(i => `• [${esc(i.sku)}] ${esc(i.name)} × ${i.qty}`).join('<br/>')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function changeOrderStatus(idx, status) {
+      if (state.orders[idx]) {
+        state.orders[idx].status = status;
+        persistState();
+        showToast(`Status porudžbine promenjen u: ${status}`);
+      }
+    }
+
+    /* Admin: UI & Tema podešavanja */
+    function syncUiAdminInputs() {
+      const ui = state.ui;
+      document.getElementById('ui-primary').value = ui.primary || '#0F2544';
+      document.getElementById('ui-accent').value = ui.accent || '#EA4C1E';
+      document.getElementById('ui-bg').value = ui.bg || '#F4F6F9';
+      document.getElementById('ui-cardBg').value = ui.cardBg || '#FFFFFF';
+      document.getElementById('ui-layoutStyle').value = ui.layoutStyle || 'grid';
+      document.getElementById('ui-gridCols').value = String(ui.gridCols || 4);
+      document.getElementById('ui-menuPos').value = ui.menuPos || 'top';
+      document.getElementById('ui-ctaText').value = ui.ctaText || '+ Dodaj u korpu';
+      document.getElementById('ui-topBanner').value = ui.topBanner || '';
+      document.getElementById('ui-brandTitle').value = ui.brandTitle || '';
+      document.getElementById('ui-brandCity').value = ui.brandCity || '';
+      document.getElementById('ui-brandSub').value = ui.brandSub || '';
+      document.getElementById('ui-heroTitle').value = ui.heroTitle || '';
+      document.getElementById('ui-heroDesc').value = ui.heroDesc || '';
+      document.getElementById('ui-showHero').checked = ui.showHero !== false;
+    }
+
+    function setUiProp(key, val) {
+      state.ui[key] = val;
+      persistState();
+      applyUiTheme();
+    }
+
+    function applyThemePreset(name) {
+      const presets = {
+        classic: { primary: '#0F2544', accent: '#EA4C1E', bg: '#F4F6F9', cardBg: '#FFFFFF' },
+        red: { primary: '#991B1B', accent: '#D97706', bg: '#FEF2F2', cardBg: '#FFFFFF' },
+        green: { primary: '#064E3B', accent: '#059669', bg: '#F0FDF4', cardBg: '#FFFFFF' },
+        dark: { primary: '#1E293B', accent: '#F97316', bg: '#F1F5F9', cardBg: '#FFFFFF' }
+      };
+      if (presets[name]) {
+        state.ui = { ...state.ui, ...presets[name] };
+        persistState();
+        applyUiTheme();
+        syncUiAdminInputs();
+        showToast('Tema boja je primenjena.');
+      }
+    }
+
+    function resetUiTheme() {
+      const embedded = getEmbeddedDefaultData();
+      state.ui = { ...embedded.ui };
+      persistState();
+      applyUiTheme();
+      syncUiAdminInputs();
+      showToast('Izgled sajta je vraćen na podrazumevane vrednosti.');
+    }
+
+    function changeAdminPassword(e) {
+      e.preventDefault();
+      const np = document.getElementById('new-admin-pass').value.trim();
+      if (np.length < 4) return;
+      state.adminPassword = np;
+      persistState();
+      document.getElementById('new-admin-pass').value = '';
+      showToast('Lozinka je promenjena! Ne zaboravite da preuzmete novi index.html za hosting.');
+    }
+
+    /* =========================================================================
+       IZVOZ GOTOVOG INDEX.HTML ZA HOSTING, JSON BEKAP I CSV UVOZ
+       ========================================================================= */
+    function exportProductionHtml() {
+      try {
+        const cloneDoc = document.documentElement.cloneNode(true);
+        // Resetuj prikaze u izvezenom fajlu tako da kupci na hostingu odmah vide prodavnicu
+        const storeEl = cloneDoc.querySelector('#storefront-view');
+        const adminEl = cloneDoc.querySelector('#admin-view');
+        const loginEl = cloneDoc.querySelector('#login-modal');
+        const prodModal = cloneDoc.querySelector('#product-modal');
+        const srvModal = cloneDoc.querySelector('#service-modal');
+        const cartDrawer = cloneDoc.querySelector('#cart-drawer');
+        const toastWrap = cloneDoc.querySelector('#toast-wrap');
+        const adminBtn = cloneDoc.querySelector('#admin-header-btn');
+        const adminBtnTxt = cloneDoc.querySelector('#admin-header-btn-text');
+
+        if (storeEl) storeEl.classList.remove('hidden');
+        if (adminEl) adminEl.classList.add('hidden');
+        if (loginEl) loginEl.classList.add('hidden');
+        if (prodModal) prodModal.classList.add('hidden');
+        if (srvModal) srvModal.classList.add('hidden');
+        if (cartDrawer) cartDrawer.classList.add('hidden');
+        if (toastWrap) toastWrap.innerHTML = '';
+        if (adminBtn) adminBtn.classList.remove('logged-in');
+        if (adminBtnTxt) adminBtnTxt.textContent = '🔒 Admin prijava';
+
+        const embeddedScript = cloneDoc.querySelector('#embedded-store-data');
+        if (embeddedScript) {
+          const payload = {
+            adminPassword: state.adminPassword,
+            ui: state.ui,
+            categories: state.categories,
+            products: state.products
+          };
+          embeddedScript.textContent = '\n  ' + JSON.stringify(payload, null, 2).replace(/<\/script>/gi, '<\\/script>') + '\n  ';
+        }
+
+        const finalHtml = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+        const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Preuzet je gotov index.html spreman za upload na hosting!');
+      } catch (err) {
+        console.error(err);
+        showToast('Greška pri generisanju index.html fajla.', true);
+      }
+    }
+
+    function exportJsonBackup() {
+      const payload = {
+        store: 'MAJSTOR U KUĆI NIŠ',
+        exportedAt: new Date().toISOString(),
+        ui: state.ui,
+        categories: state.categories,
+        products: state.products,
+        orders: state.orders
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'majstor-u-kuci-nis-bekap.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('JSON bekap je preuzet.');
+    }
+
+    function importJsonBackup(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const data = JSON.parse(ev.target.result);
+          if (data.categories) state.categories = data.categories;
+          if (Array.isArray(data.products)) state.products = data.products;
+          if (data.ui) state.ui = { ...state.ui, ...data.ui };
+          if (Array.isArray(data.orders)) state.orders = data.orders;
+          persistState();
+          applyUiTheme();
+          renderAdminAll();
+          showToast(`Uvezeno ${state.products.length} artikala iz JSON bekapa.`);
+        } catch (err) {
+          showToast('Neispravan JSON fajl.', true);
+        } finally {
+          e.target.value = '';
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    function importCsvProducts(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const text = ev.target.result;
+          const lines = text.split(/\r?\n/).filter(l => l.trim());
+          if (lines.length < 2) {
+            showToast('CSV fajl je prazan.', true);
+            return;
+          }
+          const sep = lines[0].includes(';') ? ';' : ',';
+          let added = 0;
+          for (let i = 1; i < lines.length; i++) {
+            const cols = lines[i].split(sep).map(c => c.replace(/^"|"$/g, '').trim());
+            if (cols.length < 2 || !cols[0]) continue;
+            const sku = cols[0];
+            const name = cols[1] || ('Artikal ' + sku);
+            const catRaw = cols[2] || 'Elektromaterijal';
+            const price = parseFloat((cols[3] || '0').replace(/[^\d.,]/g, '').replace(',', '.')) || 0;
+            const desc = cols[4] || '';
+
+            const mainCat = Object.keys(state.categories).find(k => catRaw.toLowerCase().includes(k.toLowerCase())) || Object.keys(state.categories)[0];
+            const subCat = (state.categories[mainCat] && state.categories[mainCat][0]) || 'Opšte';
+
+            state.products.push({
+              id: 'csv-' + Date.now() + '-' + i,
+              sku,
+              name,
+              price: Math.round(price),
+              mainCategory: mainCat,
+              subCategory: subCat,
+              inStock: true,
+              description: desc,
+              image: FALLBACK_SVG
+            });
+            added++;
+          }
+          persistState();
+          renderAdminProductsTable();
+          showToast(`Uvezeno ${added} artikala iz CSV fajla!`);
+        } catch (err) {
+          showToast('Greška pri čitanju CSV fajla.', true);
+        } finally {
+          e.target.value = '';
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    /* =========================================================================
+       POKRETANJE APLIKACIJE
+       ========================================================================= */
+    window.addEventListener('DOMContentLoaded', () => {
+      initState();
+      applyUiTheme();
+      updateAdminHeaderButton();
+      updateCartBadge();
+      renderCategoryNavigation();
+      renderCatalog();
+    });
+  </script>
+</body>
+</html>
